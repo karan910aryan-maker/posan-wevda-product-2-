@@ -80,6 +80,67 @@
     .safe-note { text-align: center; font-size: 13px; color: #374151; font-weight: 700; margin-top: 12px; }
 
     .footer-meta { text-align: center; padding: 22px 14px; font-size: 12px; border-top: 2px dotted #09090b; line-height: 1.6; }
+ 
+  .after-hero {
+  background: #facc15;
+  padding: 14px 12px 10px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.pulse-order-btn {
+  display: block;
+  width: 100%;
+  background: linear-gradient(180deg, #fde047 0%, #eab308 100%);
+  color: #09090b;
+  border: 3px solid #dc2626;
+  border-radius: 999px;
+  padding: 13px 18px;
+  font-size: 26px;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 5px 0 #991b1b;
+  animation: orderPulse 1.35s ease-in-out infinite;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes orderPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.045);
+  }
+}
+
+.hero-subtext {
+  margin: 14px auto 12px;
+  color: #09090b;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.32;
+}
+
+.call-pill-btn {
+  display: block;
+  width: 100%;
+  background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
+  color: #09090b;
+  border: 3px solid #dc2626;
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-size: 26px;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #991b1b;
+}
+
+
+
+
+    
+  
   </style>
 </head>
 <body>
@@ -89,6 +150,17 @@
     <img src="pro.jpg" alt="Product Banner" class="product-hero" />
     <div class="tag-10x">10x Power</div>
 
+<div class="after-hero">
+  <a href="#order-form" class="pulse-order-btn">अभी ऑर्डर करें →</a>
+
+  <p class="hero-subtext">
+    एक पुरुष के जीवन का सबसे कठिन समय तब होता है, जब वह अपनी मर्दाना ताकत को खो देता हैं.
+    अपनी महिला पार्टनर को संतुष्ट नहीं कर पाता हैं.
+  </p>
+
+  <a href="tel:7827449808" class="call-pill-btn">📞 7827449808</a>
+</div>
+    
     <div class="price-card">
       <div class="mrp">✖ Price: 5,380/-</div>
       <div class="offer">✔ Offer Price: 2690/- Only</div>
