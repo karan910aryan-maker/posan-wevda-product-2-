@@ -136,7 +136,58 @@
   box-shadow: 0 4px 0 #991b1b;
 }
 
+.mobile-fit-media {
+  width: 100%;
+  margin: 12px 0;
+  background: #09090b;
+  overflow: hidden;
+}
 
+.mobile-fit-media img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.checklist-section {
+  background: #facc15;
+  padding: 14px 12px 18px;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.checklist-item:last-child {
+  margin-bottom: 0;
+}
+
+.tick-circle {
+  flex: 0 0 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.tick-label {
+  color: #09090b;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.12;
+}
+    
+    
 
 
     
@@ -160,6 +211,32 @@
 
   <a href="tel:7827449808" class="call-pill-btn">📞 7827449808</a>
 </div>
+    
+<div class="mobile-fit-media">
+  <img src="banner-mobile.webp" alt="Wellness Banner" />
+</div>
+
+    <section class="checklist-section">
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">अपने लिंग को लम्बा करना चाहते हैं?</span>
+  </div>
+
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">शुक्राणुओं की संख्या बढ़ाना चाहते हैं?</span>
+  </div>
+
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">शारीरिक कमजोरी को जड़ से ठीक करना चाहते हैं?</span>
+  </div>
+</section>
+
+
+
+
+
     
     <div class="price-card">
       <div class="mrp">✖ Price: 5,380/-</div>
