@@ -186,7 +186,205 @@
   font-weight: 900;
   line-height: 1.12;
 }
+
+    .ing-showcase {
+  background: #111114;
+  padding: 18px 12px;
+  border-top: 3px solid #facc15;
+  border-bottom: 3px solid #facc15;
+}
+
+.ing-heading {
+  color: #facc15;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  margin-bottom: 14px;
+}
+
+.ing-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(145deg, #1b1b22, #121217);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  border-left: 5px solid #facc15;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.ing-card:last-child {
+  margin-bottom: 0;
+}
+
+.ing-thumb {
+  flex: 0 0 68px;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #facc15;
+  background: #09090b;
+}
+
+.ing-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ing-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.ing-name {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.ing-tag {
+  background: rgba(250, 204, 21, 0.16);
+  color: #facc15;
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.ing-desc {
+  color: #d4d4d8;
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+    .story-blocks {
+  background: #09090b;
+  padding: 16px 12px 18px;
+}
+
+.story-card {
+  margin-bottom: 16px;
+}
+
+.story-title {
+  color: #ffffff;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.story-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 2px solid rgba(250, 204, 21, 0.45);
+  background: #141417;
+}
     
+.women-expect-section {
+  background: #09090b;
+  padding: 18px 0 0;
+}
+
+.power-10x {
+  color: #ef4444;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.expect-pill {
+  margin: 0 12px 18px;
+  padding: 14px 16px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 800;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #27272a, #09090b);
+  border: 1px solid #3f3f46;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
+}
+
+.expect-list {
+  padding: 4px 14px 20px;
+}
+
+.expect-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.expect-row:last-child {
+  margin-bottom: 0;
+}
+
+.expect-icon {
+  flex: 0 0 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: #18181b;
+  border: 1px solid rgba(250, 204, 21, 0.4);
+  color: #ffffff;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.expect-text {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.research-wrap {
+  background: #facc15;
+  padding: 16px 12px 14px;
+}
+
+.research-box {
+  border: 3px dotted #09090b;
+  padding: 18px 14px;
+  text-align: center;
+  color: #09090b;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.32;
+  margin-bottom: 16px;
+}
+
+.benefits-heading {
+  margin-top: 14px;
+  text-align: center;
+  color: #dc2626;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.benefits-italic {
+  font-style: italic;
+}
     
 
 
@@ -248,7 +446,122 @@
   </div>
 </section>
 
+    <section class="ing-showcase">
+  <h2 class="ing-heading">Key Ayurvedic Ingredients</h2>
 
+  <div class="ing-card">
+    <img src="gokhru.jpg" alt="गोखरू" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">गोखरू</span>
+        <span class="ing-tag">Vitality</span>
+      </div>
+      <p class="ing-desc">मजबूती, स्टैमिना और नेचुरल ड्राइव को सपोर्ट करने में सहायक।</p>
+    </div>
+  </div>
+
+  <div class="ing-card">
+    <img src="safed-musli.jpg" alt="सफ़ेद मूसली" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">सफ़ेद मूसली</span>
+        <span class="ing-tag">Endurance</span>
+      </div>
+      <p class="ing-desc">थकान कम करने और लंबे समय तक परफॉर्मेंस बनाए रखने में मददगार।</p>
+    </div>
+  </div>
+
+  <div class="ing-card">
+    <img src="abhrak-bhasma.jpg" alt="अभ्रक भस्म" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">अभ्रक भस्म</span>
+        <span class="ing-tag">Strength</span>
+      </div>
+      <p class="ing-desc">पारंपरिक रसायन blend जो शरीर की ऊर्जा और रिवाइटलाइज़ेशन में काम आता है।</p>
+    </div>
+  </div>
+
+  <div class="ing-card">
+    <img src="ashwagandha.jpg" alt="अश्वगंधा" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">अश्वगंधा</span>
+        <span class="ing-tag">Balance</span>
+      </div>
+      <p class="ing-desc">स्ट्रेस कम करने, फोकस और हेल्दी हार्मोनल सपोर्ट के लिए जाना जाता है।</p>
+    </div>
+  </div>
+
+  <div class="ing-card">
+    <img src="shilajit.jpg" alt="शिलाजीत" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">शिलाजीत</span>
+        <span class="ing-tag">Recovery</span>
+      </div>
+      <p class="ing-desc">सेलुलर एनर्जी और डेली रिकवरी को बूस्ट करने वाला क्लासिक मिनरल रेज़िन।</p>
+    </div>
+  </div>
+</section>
+    <section class="story-blocks">
+  <div class="story-card">
+    <h3 class="story-title">जोश और उत्तेजना का संचार करें</h3>
+    <img src="banner-energy.webp" alt="Energy and Vitality" class="story-img" />
+  </div>
+
+  <div class="story-card">
+    <h3 class="story-title">बिस्तर पर देर तक टिकाएं</h3>
+    <img src="banner-stamina.webp" alt="Stamina and Endurance" class="story-img" />
+  </div>
+
+  <a href="tel:7827449808" class="call-pill-btn">📞 7827449808</a>
+</section>
+
+   <div class="story-card">
+    <h3 class="story-title">आत्मविश्वास और जोश को वापस लाएं</h3>
+    <img src="banner-confidence.webp" alt="Confidence and Vitality" class="story-img" />
+  </div>
+
+  <div class="story-card">
+    <h3 class="story-title">लगातार बेहतर परफॉर्मेंस पाएं</h3>
+    <img src="banner-performance.webp" alt="Consistent Performance" class="story-img" />
+  </div>
+
+  <a href="tel:7827449808" class="call-pill-btn">📞 7827449808</a> 
+
+<section class="women-expect-section">
+  <div class="power-10x">10x Power</div>
+  <div class="expect-pill">आखिर क्या चाहती हैं महिलाएं?</div>
+
+  <div class="expect-list">
+    <div class="expect-row">
+      <span class="expect-icon">★</span>
+      <span class="expect-text">मजबूत स्टैमिना और आत्मविश्वास</span>
+    </div>
+    <div class="expect-row">
+      <span class="expect-icon">⚡</span>
+      <span class="expect-text">देर तक चलने वाला परफॉर्मेंस</span>
+    </div>
+    <div class="expect-row">
+      <span class="expect-icon">♥</span>
+      <span class="expect-text">दमदार पार्टनर जो उन्हें संतुष्ट रखे</span>
+    </div>
+  </div>
+
+  <div class="research-wrap">
+    <div class="research-box">
+      एक रिसर्च के अनुसार Advance Formula के इस्तेमाल से पुरुषों की स्टैमिना और परफॉर्मेंस से जुड़ी समस्याओं में सुधार देखा जाता है.
+    </div>
+
+    <a href="tel:7827449808" class="call-pill-btn">📞 7827449808</a>
+
+    <h2 class="benefits-heading">
+      <span class="benefits-italic">Formula</span> के फायदे
+    </h2>
+  </div>
+</section>
+    
 
 
 
