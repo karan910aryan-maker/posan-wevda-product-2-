@@ -494,7 +494,109 @@
   line-height: 1.32;
   margin-bottom: 14px;
 }
+.after-herbs-media {
+  width: 100%;
+  background: #09090b;
+  padding: 12px;
+  overflow: hidden;
+}
 
+.after-herbs-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 2px solid rgba(250, 204, 21, 0.45);
+}
+.cod-form-wrap {
+  background: #ffffff;
+  padding: 16px 12px 24px;
+  scroll-margin-top: 56px;
+}
+
+.cod-form-card {
+  background: #18181b;
+  border: 3px solid #d97706;
+  border-radius: 18px;
+  padding: 20px 16px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+}
+
+.cod-field {
+  margin-bottom: 16px;
+}
+
+.cod-field label {
+  display: block;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.cod-field label span {
+  color: #ef4444;
+}
+
+.cod-field input {
+  width: 100%;
+  height: 54px;
+  padding: 0 14px;
+  background: #ffffff;
+  color: #111827;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  outline: none;
+}
+
+.cod-field input::placeholder {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.cod-phone-group {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.cod-country {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 14px;
+  height: 54px;
+  background: #f3f4f6;
+  color: #111827;
+  font-size: 17px;
+  font-weight: 800;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.cod-phone-group input {
+  flex: 1;
+  min-width: 0;
+}
+
+.cod-submit-btn {
+  width: 100%;
+  margin-top: 6px;
+  padding: 15px 18px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%);
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+    
 
     
   
@@ -723,9 +825,54 @@
     Advance Formula कमजोरी को दूर करने में सहायक है। जोश, स्टैमिना और डेली एनर्जी को सपोर्ट करता है, जिससे रोज़मर्रा की परफॉर्मेंस और आत्मविश्वास दोनों बेहतर महसूस होते हैं।
   </p>
 
+ <div class="after-herbs-media">
+  <img src="after-herbs.webp" alt="Wellness Banner" class="after-herbs-img" />
+</div>
+  
   <div class="tag-10x">10x Power</div>
   
 </section>
+    
+ <section class="cod-form-wrap" id="order-form">
+  <form class="cod-form-card" id="codOrderForm">
+    <div class="cod-field">
+      <label for="fullName">Full Name <span>*</span></label>
+      <input id="fullName" type="text" required placeholder="अपना पूरा नाम लिखे" />
+    </div>
+
+    <div class="cod-field">
+      <label for="yourAge">Your Age <span>*</span></label>
+      <input id="yourAge" type="number" min="18" max="99" required placeholder="अपना उम्र डालें" />
+    </div>
+
+    <div class="cod-field">
+      <label for="yourWeight">Your Weight <span>*</span></label>
+      <input id="yourWeight" type="number" min="30" max="200" required placeholder="अपना वजन डालें" />
+    </div>
+
+    <div class="cod-field">
+      <label for="phoneNumber">Phone Number <span>*</span></label>
+      <div class="cod-phone-group">
+        <span class="cod-country">🇮🇳 +91</span>
+        <input id="phoneNumber" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10 अंकों का मोबाइल नंबर दर्ज करें" />
+      </div>
+    </div>
+
+    <div class="cod-field">
+      <label for="streetAddress">Street Address <span>*</span></label>
+      <input id="streetAddress" type="text" required placeholder="अपना पूरा पता भरिये" />
+    </div>
+
+    <div class="cod-field">
+      <label for="zipCode">Zip/Postal Code <span>*</span></label>
+      <input id="zipCode" type="tel" pattern="[0-9]{6}" maxlength="6" required placeholder="पिन कोड लिखिए" />
+    </div>
+
+    <button type="submit" class="cod-submit-btn">ORDER NOW</button>
+  </form>
+</section>
+
+    
     
 
 
