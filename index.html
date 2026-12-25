@@ -595,7 +595,114 @@
   letter-spacing: 0.5px;
   cursor: pointer;
 }
+.customer-reviews-section {
+  background: #facc15;
+  padding: 18px 12px 20px;
+}
 
+.reviews-heading {
+  color: #dc2626;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+
+.reviews-italic {
+  font-style: italic;
+}
+
+.review-post-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.review-post-header {
+  background: #18181b;
+  color: #ffffff;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.review-author-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #facc15;
+  background: #27272a;
+}
+
+.review-author-name {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.review-author-date {
+  font-size: 12px;
+  color: #d4d4d8;
+  letter-spacing: 0.4px;
+  margin-top: 2px;
+}
+
+.review-social-badge {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #18181b;
+  font-weight: 900;
+  font-size: 19px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.review-post-text {
+  color: #111827;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.42;
+  padding: 14px 14px 12px;
+}
+
+.review-post-media {
+  position: relative;
+  width: 100%;
+  background: #09090b;
+}
+
+.review-post-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.review-call-overlay {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 14px;
+  width: auto;
+  margin: 0;
+  z-index: 2;
+}
+
+    
     
 
     
@@ -872,6 +979,34 @@
   </form>
 </section>
 
+  <section class="customer-reviews-section">
+  <h2 class="reviews-heading">
+    क्या कहते है कस्टमर<br />
+    <span class="reviews-italic">Advance Formula</span> के बारे में
+  </h2>
+
+  <article class="review-post-card">
+    <div class="review-post-header">
+      <div class="review-author-wrap">
+        <img src="reviewer-avatar.webp" alt="Reviewer" class="review-avatar" />
+        <div class="review-author-meta">
+          <div class="review-author-name">Hemraj Prasad</div>
+          <div class="review-author-date">MAY 02 2024</div>
+        </div>
+      </div>
+      <span class="review-social-badge" aria-hidden="true">f</span>
+    </div>
+
+    <p class="review-post-text">
+      यदि आप बेहतर स्टैमिना और आत्मविश्वास चाहते हैं, तो Advance Formula काफी असरदार है! नियमित इस्तेमाल से एनर्जी और रूटीन परफॉर्मेंस में अच्छा फर्क दिखा।
+    </p>
+
+    <div class="review-post-media">
+      <img src="review-photo.webp" alt="Customer feedback photo" class="review-post-img" />
+      <a href="tel:7827449808" class="call-pill-btn review-call-overlay">📞 7827449808</a>
+    </div>
+  </article>
+</section>
     
     
 
